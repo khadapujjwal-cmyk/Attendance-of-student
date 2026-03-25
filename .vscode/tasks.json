@@ -1,0 +1,72 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "2.0.0",
+    "configurations": [
+        {
+            "type": "java (buildArtifact)",
+            "name": "index",
+            "request": "launch",
+            "mainClass": "com.core2web.index",
+            "projectName": "demo"
+        },
+        {
+            "type": "java (buildArtifact)",
+            "name": "page3",
+            "request": "launch",
+            "mainClass": "com.core2web.page3",
+            "projectName": "demo"
+        },
+        {
+            "type": "java (buildArtifact)",
+            "name": "AboutUsGradientPage",
+            "request": "launch",
+            "mainClass": "com.core2web.AboutUsGradientPage",
+            "projectName": "demo"
+        },
+        {
+            "type": "java (buildArtifact)",
+            "name": "MentoraDashboard",
+            "request": "launch",
+            "mainClass": "com.core2web.MentoraDashboard",
+            "projectName": "demo"
+        },
+        {
+            "type": "java (buildArtifact)",
+            "name": "page",
+            "request": "launch",
+            "mainClass": "com.core2web.page",
+            "projectName": "demo"
+        },
+        {
+            "type": "java (buildArtifact)",
+            "name": "TaskManagementToolUI",
+            "request": "launch",
+            "mainClass": "com.core2web.TaskManagementToolUI",
+            "projectName": "demo"
+        },
+        {
+            "type": "java (buildArtifact)",
+            "name": "Current File",
+            "request": "launch",
+            "mainClass": "${file}"
+        },
+        {
+            "type": "java (buildArtifact)",
+            "name": "Main",
+            "request": "launch",
+            "mainClass": "com.core2web.Main",
+            "projectName": "demo",
+            "vmArgs": "--module-path \"C:/Program Files/javafx-sdk-21.0.7/lib\" --add-modules javafx.controls,javafx.fxml"
+        },
+        {
+            "type": "java (buildArtifact)",
+            "name": "program1",
+            "request": "launch",
+            "mainClass": "program1",
+            "projectName": "java_f68f011c",
+            "vmArgs": "--module-path \"C:/Program Files/javafx-sdk-21.0.7/lib\" --add-modules javafx.controls,javafx.fxml"
+        }
+    ]
+}
